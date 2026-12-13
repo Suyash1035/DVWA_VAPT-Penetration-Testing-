@@ -78,7 +78,7 @@ DVWA-Web-Application-VAPT/
 └── Lab_Setup/
     ├── docker-compose.yml
     └── Setup_Guide.md
-
+---
 
 Step 1 — Install Docker
     sudo apt update
