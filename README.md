@@ -79,33 +79,30 @@ Your final report will contain:
 
 **GitHub project structure**
 
-
-DVWA-Web-Application-VAPT/
-│
-├── README.md
-├── Documentation/
-│   ├── VAPT_Final_Report.pdf
-│   ├── Executive_Summary.pdf
-│   └── Methodology.md
-│
-├── Screenshots/
-│   ├── Installation/
-│   ├── Reconnaissance/
-│   ├── SQL_Injection/
-│   ├── XSS/
-│   ├── Command_Injection/
-│   ├── File_Upload/
-│   └── ZAP_Scan/
-│
-├── Vulnerability_Findings/
-│   ├── Vulnerability_Register.xlsx
-│   └── Remediation.md
-│
-└── Lab_Setup/
+ DVWA-Web-Application-VAPT/
+ │
+ ├── README.md
+ ├── Documentation/
+ │   ├── VAPT_Final_Report.pdf
+ │   ├── Executive_Summary.pdf
+ │   └── Methodology.md
+ │
+ ├── Screenshots/
+ │   ├── Installation/
+ │   ├── Reconnaissance/
+ │   ├── SQL_Injection/
+ │   ├── XSS/
+ │   ├── Command_Injection/
+ │   ├── File_Upload/
+ │   └── ZAP_Scan/
+ │
+ ├── Vulnerability_Findings/
+ │   ├── Vulnerability_Register.xlsx
+ │   └── Remediation.md
+ │
+ └ ── Lab_Setup/
     ├── docker-compose.yml
     └── Setup_Guide.md
-
-
 ---
 
 Step 1 — Install Docker
