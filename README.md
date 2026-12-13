@@ -37,19 +37,19 @@ SS-03	DVWA security level configuration  ![App Demo](https://github.com/Suyash10
 
 
 
-SS-04	Burp Suite HTTP interception       ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Burp%20Suite.png))
+SS-04	Burp Suite HTTP interception       ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Burp%20Suite.png)
 
 
 
-SS-05	SQL Injection testing              ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/SQL%20Injection.png))
+SS-05	SQL Injection testing              ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/SQL%20Injection.png)
 
 
 
-SS-06	Reflected XSS testing              ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/XSS.png))
+SS-06	Reflected XSS testing              ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/XSS.png)
 
 
 
-SS-07	Stored XSS testing                 ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/CMD%20XSS2.png))
+SS-07	Stored XSS testing                 ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/CMD%20XSS2.png)
 
 
 SS-08	Command Injection testing          ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Command-Injection.png)
