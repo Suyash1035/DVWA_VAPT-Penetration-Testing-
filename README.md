@@ -26,17 +26,17 @@ I will structure the report around these evidence screenshots:
 **Screenshot ID	Evidence**
 ---
 SS-01	DVWA installation and configuration ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K1.png)
-SS-02	DVWA login page ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K3.png)  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K4.png) ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
-SS-03	DVWA security level configuration  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/WelcomePageDVWA.png) ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/DB-ActivityDVWA.png) ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/DB-ActivityDVWA.png)
-SS-04	Nmap scan results                  ![App Demo]()   
-SS-05	Burp Suite HTTP interception       ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Burp%20Suite.png))
-SS-06	SQL Injection testing              ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/SQL%20Injection.png))
-SS-07	Reflected XSS testing              ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/XSS.png))
-SS-08	Stored XSS testing                 ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/CMD%20XSS2.png))
-SS-09	Command Injection testing          ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Command-Injection.png)
-SS-10	File Upload testing                ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/fileupload.png)
-SS-11	OWASP ZAP scan results             ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/ZAP.png)
-SS-12	Final vulnerability summary        ![App Demo]()
+SS-02	DVWA login page ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K3.png)  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K4.png) 
+SS-03	DVWA security level configuration  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/WelcomePageDVWA.png) ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/DB-ActivityDVWA.png) 
+
+SS-04	Burp Suite HTTP interception       ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Burp%20Suite.png))
+SS-05	SQL Injection testing              ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/SQL%20Injection.png))
+SS-06	Reflected XSS testing              ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/XSS.png))
+SS-07	Stored XSS testing                 ![App Demo]((https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/CMD%20XSS2.png))
+SS-08	Command Injection testing          ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Command-Injection.png)
+SS-9	File Upload testing                ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/fileupload.png)
+SS-10	OWASP ZAP scan results             ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/ZAP.png)
+
 
 Final VAPT report structure
 Your final report will contain:
