@@ -23,11 +23,9 @@ Browser Developer Tools	HTTP request inspection
 Supporting screenshots required
 I will structure the report around these evidence screenshots:
 Screenshot ID	Evidence
-SS-01	DVWA installation and configuration
-![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K1.png)
-
-SS-02	DVWA login page
-SS-03	DVWA security level configuration
+SS-01	DVWA installation and configuration ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K1.png)
+SS-02	DVWA login page ![App Demo]([https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K1.png](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-03	DVWA security level configuration 
 SS-04	Nmap scan results
 SS-05	Burp Suite HTTP interception
 SS-06	SQL Injection testing
