@@ -24,6 +24,8 @@ Supporting screenshots required
 I will structure the report around these evidence screenshots:
 Screenshot ID	Evidence
 SS-01	DVWA installation and configuration
+![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K1.png)
+
 SS-02	DVWA login page
 SS-03	DVWA security level configuration
 SS-04	Nmap scan results
