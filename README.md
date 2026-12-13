@@ -26,17 +26,17 @@ I will structure the report around these evidence screenshots:
 **Screenshot ID	Evidence**
 ---
 SS-01	DVWA installation and configuration ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K1.png)
-SS-02	DVWA login page ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
-SS-03	DVWA security level configuration 
-SS-04	Nmap scan results
-SS-05	Burp Suite HTTP interception
-SS-06	SQL Injection testing
-SS-07	Reflected XSS testing
-SS-08	Stored XSS testing
-SS-09	Command Injection testing
-SS-10	File Upload testing
-SS-11	OWASP ZAP scan results
-SS-12	Final vulnerability summary
+SS-02	DVWA login page ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png) + ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K3.png) + ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/K4.png)
+SS-03	DVWA security level configuration  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-04	Nmap scan results                  ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)   
+SS-05	Burp Suite HTTP interception       ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-06	SQL Injection testing              ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-07	Reflected XSS testing              ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-08	Stored XSS testing                 ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-09	Command Injection testing          ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-10	File Upload testing                ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-11	OWASP ZAP scan results             ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
+SS-12	Final vulnerability summary        ![App Demo](https://github.com/Suyash1035/DVWA_VAPT-Penetration-Testing-/blob/main/Active.png)
 
 Final VAPT report structure
 Your final report will contain:
