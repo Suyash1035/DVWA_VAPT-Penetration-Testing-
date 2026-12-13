@@ -76,7 +76,10 @@ Your final report will contain:
 13. Screenshot Appendix
 
 ---
+
 **GitHub project structure**
+
+
 DVWA-Web-Application-VAPT/
 │
 ├── README.md
@@ -101,6 +104,8 @@ DVWA-Web-Application-VAPT/
 └── Lab_Setup/
     ├── docker-compose.yml
     └── Setup_Guide.md
+
+
 ---
 
 Step 1 — Install Docker
